@@ -1,0 +1,5 @@
+[
+  {"title": "Fun(d)Tokens Goes Live on Bitcoin Cash Mainnet", "date": "December 13, 2026", "summary": "Fun(d)Tokens announced that its app is live on Bitcoin Cash mainnet, letting users hold a basket of BCH and CashTokens as a single token minted and redeemed through smart contracts. Its first fund, F-TRIO, is split by value across BCH, PUSD and RES."},
+  {"title": "Post-Quantum Vault Design for Bitcoin Cash Updated to Revision 4.1", "date": "December 13, 2026", "summary": "Developers bitcoincashautist and mainnet_pat updated their Universal Post-Quantum Vault Architecture proposal on Bitcoin Cash Research to revision 4.1, adding a scheme-agnostic multisig router. The authors say the design works in existing Bitcoin Cash Script with no consensus changes."},
+  {"title": "Bitcoin Cash Trades Near $187", "date": "December 13, 2026", "summary": "Bitcoin Cash was priced at $187.06, roughly flat over the previous 24 hours (-0.03%), according to CoinGecko data at 5:48 PM ET on December 13, 2026."}
+]
